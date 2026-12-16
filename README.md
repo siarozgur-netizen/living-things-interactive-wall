@@ -64,6 +64,10 @@ Exact display model, sensor, enclosure, and power budget are not finalized.
 - [ ] Design a wall-mount enclosure and cable route.
 - [ ] Record a short demonstration in a real room.
 
+## Engineering notes
+
+- [Interaction and power plan](docs/interaction-and-power-plan.md): state model, hardware decisions, visual experiments, and power measurement plan.
+
 ## About
 
 A personal embedded-art project exploring the boundary between a microcontroller display and a calm, responsive object for the home.
