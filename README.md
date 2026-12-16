@@ -14,6 +14,10 @@
 
 ---
 
+![Living Things interaction loop](docs/images/living-things-interaction.svg)
+
+> Concept diagram; exact hardware and power budget are not finalized.
+
 ## The idea
 
 Living Things is an interactive wall-art concept for a small display that gives a room a subtle sense of movement. The visual system is intended to feel fluid and organic, while a motion sensor can wake the display when someone is nearby and let it rest when the room is empty.
